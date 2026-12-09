@@ -1,0 +1,6 @@
+{
+  "plugin.dode-dns.name": "Domain Offensive (do.de)",
+  "plugin.dode-dns.description": "ACME DNS-01 via Domain Offensive (do.de).",
+  "plugin.dode-dns.access.token": "API token",
+  "plugin.dode-dns.config.httpTimeout": "API request timeout in seconds"
+}

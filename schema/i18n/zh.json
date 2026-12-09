@@ -1,0 +1,6 @@
+{
+  "plugin.dode-dns.name": "Domain Offensive (do.de)",
+  "plugin.dode-dns.description": "通过 Domain Offensive (do.de) 完成 ACME DNS-01 验证。",
+  "plugin.dode-dns.access.token": "令牌",
+  "plugin.dode-dns.config.httpTimeout": "HTTP 超时"
+}
